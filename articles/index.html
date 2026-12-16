@@ -1,0 +1,5 @@
+---
+layout: default
+title: Articles
+---
+<div class="page"><h1>Article library</h1><form class="search" id="filters"><input name="q" id="query" type="search" aria-label="Search articles" placeholder="Search articles"><button>Search</button></form><p><label for="category">Topic: </label><select id="category"><option value="">All topics</option>{% for topic in site.data.topics %}<option>{{ topic.name | escape }}</option>{% endfor %}</select> <button class="reset" id="reset" type="button">Clear filters</button></p><p id="count" aria-live="polite"></p>{% for article in site.articles %}<article class="article" data-category="{{ article.category | escape }}" data-search="{{ article.content | strip_html | escape }}"><small>{{ article.category | escape }}</small><h3><a href="{{ article.url | relative_url }}">{{ article.title | escape }}</a></h3><p>{{ article.description | escape }}</p></article>{% endfor %}<noscript>Search requires JavaScript. All published articles are listed above.</noscript></div><script src="{{ '/assets/search.js' | relative_url }}" defer></script>

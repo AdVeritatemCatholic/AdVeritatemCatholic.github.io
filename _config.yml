@@ -1,0 +1,16 @@
+title: Fides Quaerens
+description: A free Catholic resource exploring faith through Scripture, Tradition, history, and reason.
+url: https://fidesquaerens.github.io
+baseurl: ""
+markdown: kramdown
+collections:
+  articles:
+    output: true
+    permalink: /articles/:name/
+defaults:
+  - scope:
+      path: ""
+      type: articles
+    values:
+      layout: article
+exclude: [README.md, article-template.md, INSTALL.txt]

@@ -1,0 +1,4 @@
+---
+layout: default
+---
+<article class="page prose"><a href="{{ '/articles/' | relative_url }}">All articles</a><p class="eyebrow">{{ page.category | escape }}</p><h1>{{ page.title | escape }}</h1>{% if page.author %}<p>By {{ page.author | escape }}</p>{% endif %}{{ content }}</article>

@@ -1,0 +1,1 @@
+<div class="categories">{% for topic in site.data.topics %}<a class="category" href="{{ '/articles/' | relative_url }}?category={{ topic.name | url_encode }}"><span aria-hidden="true">{{ topic.icon }}</span>{{ topic.name | escape }}</a>{% endfor %}</div>
