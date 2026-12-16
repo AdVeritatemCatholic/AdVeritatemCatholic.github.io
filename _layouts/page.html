@@ -1,4 +1,4 @@
 ---
 layout: default
 ---
-<div class="page prose"><h1>{{ page.title | escape }}</h1>{{ content }}</div>
+<div class="page prose"><h1>{{ page.title | escape }}</h1>{% if page.url == "/about/" %}<img class="about-emblem" src="{{ '/assets/emblem.webp' | relative_url }}" alt="Fides Quaerens emblem" width="1000" height="1000">{% endif %}{{ content }}</div>
