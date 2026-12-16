@@ -1,3 +1,4 @@
+
 ---
 layout: page
 title: Theological Resources
@@ -51,19 +52,11 @@ An independent historical collection of papal documents and ecclesiastical teach
 
 ## Ecumenical Councils
 
-The ecumenical councils provide essential historical and theological context for understanding the development and authoritative articulation of Christian doctrine.
+### [Ecumenical Councils of the Catholic Church](https://www.papalencyclicals.net/councils)
 
-### [Council of Trent](https://www.papalencyclicals.net/councils/trent.htm)
+A historical collection of documents from the ecumenical councils of the Catholic Church, beginning with the First Council of Nicaea and extending through the Second Vatican Council.
 
-Particularly important for studying justification, the sacraments, Sacred Scripture, Sacred Tradition, and the Catholic response to the Protestant Reformation.
-
-### [First Vatican Council](https://www.papalencyclicals.net/councils/ecum20.htm)
-
-Important for understanding divine revelation, faith and reason, papal primacy, and papal infallibility.
-
-### [Second Vatican Council](https://www.vatican.va/archive/hist_councils/ii_vatican_council/index.htm)
-
-Official documents concerning the Church, divine revelation, the sacred liturgy, religious liberty, ecumenism, and the Church's relationship with the modern world.
+These documents provide essential historical and theological context for understanding the development and authoritative articulation of Christian doctrine, including the Trinity, Christology, justification, the sacraments, divine revelation, and ecclesiastical authority.
 
 ---
 
