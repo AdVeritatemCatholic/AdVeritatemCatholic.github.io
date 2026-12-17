@@ -1,4 +1,153 @@
 ---
 layout: default
 ---
-<article class="page prose"><a href="{{ '/articles/' | relative_url }}">All articles</a><p class="eyebrow">{{ page.category | escape }}</p><h1>{{ page.title | escape }}</h1>{% if page.author %}<p>By {{ page.author | escape }}</p>{% endif %}{{ content }}</article>
+
+{% assign words = content | strip_html | number_of_words %}
+{% assign reading_time = words | plus: 224 | divided_by: 225 %}
+{% if reading_time < 1 %}
+    {% assign reading_time = 1 %}
+{% endif %}
+
+<article class="page prose theological-article" id="article-top">
+
+    <a class="article-back" href="{{ '/articles/' | relative_url }}">
+        ← All Articles
+    </a>
+
+    <div class="article-heading">
+
+        {% if page.category %}
+        <p class="eyebrow">{{ page.category | escape }}</p>
+        {% endif %}
+
+        <h1>{{ page.title | escape }}</h1>
+
+        {% if page.description %}
+        <p class="article-description">
+            {{ page.description | escape }}
+        </p>
+        {% endif %}
+
+        <div class="article-meta">
+
+            <span>
+                By <a href="{{ '/about/' | relative_url }}">{{ page.author | default: "Max Goodman" | escape }}</a>
+            </span>
+
+            {% if page.date %}
+            <span class="meta-divider">·</span>
+            <time datetime="{{ page.date | date_to_xmlschema }}">
+                {{ page.date | date: "%B %-d, %Y" }}
+            </time>
+            {% endif %}
+
+            <span class="meta-divider">·</span>
+            <span>{{ reading_time }} min read</span>
+
+        </div>
+
+        {% if page.last_modified_at %}
+        <p class="article-updated">
+            Last updated: {{ page.last_modified_at | date: "%B %-d, %Y" }}
+        </p>
+        {% endif %}
+
+    </div>
+
+    <hr class="article-divider">
+
+    <nav id="article-toc"
+         class="article-toc"
+         aria-label="Table of contents"
+         hidden>
+        <details open>
+            <summary>Table of Contents</summary>
+            <ul id="toc-list"></ul>
+        </details>
+    </nav>
+
+    <div class="article-body" id="article-body">
+
+        {{ content }}
+
+    </div>
+
+    <hr class="article-divider">
+
+    <div class="article-end">
+        <p><em>Ad Veritatem — Seeking Truth Through Faith and Reason.</em></p>
+        <a href="#article-top">↑ Back to top</a>
+        <span> · </span>
+        <a href="{{ '/articles/' | relative_url }}">All Articles</a>
+    </div>
+
+    {% assign related = site.articles | where: "category", page.category | sort: "date" | reverse %}
+    {% assign related_count = 0 %}
+
+    {% capture related_items %}
+        {% for item in related %}
+            {% if item.url != page.url %}
+                {% if related_count < 3 %}
+                <div class="article">
+                    <h3>
+                        <a href="{{ item.url | relative_url }}">
+                            {{ item.title | escape }}
+                        </a>
+                    </h3>
+                    <p>{{ item.description | escape }}</p>
+                </div>
+                {% assign related_count = related_count | plus: 1 %}
+                {% endif %}
+            {% endif %}
+        {% endfor %}
+    {% endcapture %}
+
+    {% if related_count > 0 %}
+    <section class="related-articles">
+        <h2>Related Articles</h2>
+        {{ related_items }}
+    </section>
+    {% endif %}
+
+</article>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const body = document.getElementById("article-body");
+    const toc = document.getElementById("article-toc");
+    const list = document.getElementById("toc-list");
+
+    if (!body || !toc || !list) return;
+
+    const headings = body.querySelectorAll("h2, h3");
+
+    if (headings.length < 3) return;
+
+    headings.forEach(function (heading, index) {
+
+        if (!heading.id) {
+            let id = "article-section-" + (index + 1);
+            while (document.getElementById(id)) {
+                id += "-section";
+            }
+            heading.id = id;
+        }
+
+        const item = document.createElement("li");
+        const link = document.createElement("a");
+
+        link.href = "#" + heading.id;
+        link.textContent = heading.textContent;
+
+        if (heading.tagName === "H3") {
+            item.classList.add("toc-subheading");
+        }
+
+        item.appendChild(link);
+        list.appendChild(item);
+
+    });
+
+    toc.hidden = false;
+});
+</script>
