@@ -1,16 +1,55 @@
-- name: "Salvation & Justification"
-  icon: "✝"
-- name: "Scripture & Tradition"
-  icon: "▤"
-- name: "Church & Papacy"
-  icon: "♜"
-- name: "Sacraments"
-  icon: "♰"
-- name: "Mary & Saints"
-  icon: "✧"
-- name: "Grace & Predestination"
-  icon: "☼"
+- name: "God, Trinity & Creation"
+  image: "/assets/topics/god-trinity.webp"
+  description: "God's existence and attributes, the Trinity, creation, providence, angels, and the human person."
+
+- name: "Jesus Christ & Redemption"
+  image: "/assets/topics/christ-redemption.webp"
+  description: "The Incarnation, Christ's person and natures, His Passion, Resurrection, Ascension, and saving work."
+
+- name: "Salvation, Justification & the Christian Life"
+  image: "/assets/topics/salvation.webp"
+  description: "Salvation, justification, sanctification, faith and works, merit, perseverance, conversion, and eternal security."
+
+- name: "Grace, Freedom & Predestination"
+  image: "/assets/topics/grace.webp"
+  description: "Divine grace, free will, election, efficacious grace, predestination, Thomism, and Molinism."
+
+- name: "Divine Revelation, Scripture & Tradition"
+  image: "/assets/topics/revelation.webp"
+  description: "Divine revelation, inspiration, biblical interpretation, the canon, Sacred Tradition, the Magisterium, and sola scriptura."
+
+- name: "The Church, Papacy & Ecumenism"
+  image: "/assets/topics/church.webp"
+  description: "Ecclesiology, apostolic succession, bishops, councils, papal authority, the laity, and Christian unity."
+
+- name: "Sacraments, Liturgy & Worship"
+  image: "/assets/topics/sacraments.webp"
+  description: "The seven sacraments, the Mass, liturgical rites, the liturgical year, sacramentals, and Catholic worship."
+
+- name: "Mary, Saints & Devotions"
+  image: "/assets/topics/mary-saints.webp"
+  description: "Marian dogmas, the communion of saints, intercession, veneration, canonization, relics, and devotions."
+
+- name: "Philosophy, Faith & Reason"
+  image: "/assets/topics/philosophy.webp"
+  description: "Metaphysics, natural theology, arguments for God's existence, the problem of evil, and faith and reason."
+
+- name: "Moral Theology & Catholic Social Teaching"
+  image: "/assets/topics/moral-theology.webp"
+  description: "Sin, virtue, conscience, natural law, Christian ethics, bioethics, human dignity, justice, and the common good."
+
+- name: "Prayer & Spiritual Life"
+  image: "/assets/topics/prayer.webp"
+  description: "Prayer, contemplation, holiness, discernment, spiritual practices, and growth in virtue."
+
 - name: "Church History"
-  icon: "§"
-- name: "Philosophy & Theology"
-  icon: "◇"
+  image: "/assets/topics/history.webp"
+  description: "Early Christianity, the Church Fathers, ecumenical councils, the Reformation, and historical doctrinal development."
+
+- name: "Death, Judgment & the Last Things"
+  image: "/assets/topics/last-things.webp"
+  description: "Death, judgment, heaven, hell, purgatory, the Second Coming, resurrection, and the new creation."
+
+- name: "Theological Debates & Catholic Opinions"
+  image: "/assets/topics/debates.webp"
+  description: "Legitimate theological disagreements and schools of thought within the boundaries of authoritative Catholic teaching."
