@@ -487,3 +487,186 @@
         transform: none;
     }
 }
+
+/* ========================================
+   AD VERITATEM APPAREL
+   ======================================== */
+
+.apparel-page {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 45px 0;
+}
+
+.apparel-intro {
+    max-width: 800px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.apparel-intro h1 {
+    font-size: clamp(36px, 6vw, 60px);
+    margin: 18px 0;
+}
+
+.apparel-intro p {
+    color: var(--muted);
+}
+
+.apparel-motto {
+    font-size: 22px;
+    font-style: italic;
+}
+
+.apparel-notice {
+    background: rgba(181, 151, 95, 0.08);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 22px;
+    margin: 28px 0;
+}
+
+.apparel-notice strong {
+    font-size: 19px;
+}
+
+.apparel-notice p {
+    margin: 8px 0 0;
+    font-size: 16px;
+}
+
+.apparel-button {
+    display: inline-block;
+    background: var(--navy);
+    color: var(--gold);
+    border: 1px solid var(--gold);
+    border-radius: 4px;
+    padding: 12px 26px;
+    text-decoration: none;
+    font: 14px Arial, sans-serif;
+    letter-spacing: 1px;
+    transition: background 0.2s ease;
+}
+
+.apparel-button:hover {
+    background: #344256;
+}
+
+.apparel-page section {
+    padding: 40px 0;
+}
+
+.apparel-description {
+    max-width: 720px;
+    margin: 0 auto 28px;
+    color: var(--muted);
+}
+
+.apparel-feature img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 24px auto;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+}
+
+.apparel-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    align-items: start;
+}
+
+.apparel-card {
+    margin: 0;
+    background: #fdfaf4;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.apparel-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.apparel-card figcaption {
+    padding: 20px;
+    text-align: center;
+}
+
+.apparel-card h3 {
+    font-size: 22px;
+    margin: 0 0 8px;
+}
+
+.apparel-card p {
+    font-size: 15px;
+    color: var(--muted);
+    margin: 0;
+}
+
+#apparel-interest {
+    max-width: 850px;
+    margin: 0 auto;
+    scroll-margin-top: 25px;
+}
+
+.apparel-closing {
+    text-align: center;
+    color: var(--muted);
+    font-size: 15px;
+    font-style: italic;
+    padding: 20px 0;
+}
+
+/* Apparel dark mode */
+
+.dark .apparel-card {
+    background: #243044;
+}
+
+.dark .apparel-notice {
+    background: rgba(213, 183, 126, 0.06);
+}
+
+.dark .apparel-button {
+    background: #243044;
+}
+
+.dark .apparel-button:hover {
+    background: #344256;
+}
+
+/* Apparel mobile layout */
+
+@media (max-width: 650px) {
+
+    .apparel-page {
+        padding: 30px 0;
+    }
+
+    .apparel-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .apparel-page section {
+        padding: 30px 0;
+    }
+
+    .apparel-intro {
+        margin-bottom: 30px;
+    }
+
+    .apparel-card figcaption {
+        padding: 16px;
+    }
+
+    .apparel-motto {
+        font-size: 19px;
+    }
+
+}
