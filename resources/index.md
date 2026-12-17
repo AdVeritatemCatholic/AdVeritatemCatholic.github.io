@@ -5,19 +5,21 @@ title: Theological Resources
 
 *Exploring the riches of the Christian intellectual tradition.*
 
-The following resources are provided to encourage deeper study of Sacred Scripture, Catholic doctrine, Church history, theology, and philosophy.
+The following resources are provided to encourage deeper study of Sacred Scripture, Catholic doctrine, Church history, theology, philosophy, and Christian literature.
 
 Ad Veritatem encourages readers to consult primary sources, examine theological arguments in their proper context, and continually deepen their understanding of the faith.
 
 ## Sacred Scripture
 
+### [Bible Gateway — New Revised Standard Version, Catholic Edition (NRSV-CE)](https://www.biblegateway.com/passage/?search=Matthew%201&version=NRSVCE)
+
+The preferred biblical translation used throughout Ad Veritatem. The NRSV-CE contains the complete Catholic biblical canon and provides a modern English translation suitable for theological study, biblical interpretation, and apologetics.
+
+Bible Gateway also provides access to other biblical translations for comparative study.
+
 ### [United States Conference of Catholic Bishops — Bible](https://bible.usccb.org/bible)
 
-The complete New American Bible, Revised Edition, including introductions, explanatory notes, and the full Catholic biblical canon.
-
-### [Bible Gateway](https://www.biblegateway.com/)
-
-A searchable collection of biblical translations, useful for comparing passages and examining differences in translation.
+The complete New American Bible, Revised Edition, including introductions, explanatory notes, and the full Catholic biblical canon. A valuable supplementary resource for Catholic biblical study.
 
 ### [STEP Bible](https://www.stepbible.org/)
 
@@ -65,20 +67,6 @@ These documents provide essential historical and theological context for underst
 
 An extensive collection of English translations of early Christian writings, including works by St. Ignatius of Antioch, St. Irenaeus, St. Athanasius, St. Augustine, and many others.
 
-### [Christian Classics Ethereal Library](https://www.ccel.org/)
-
-A substantial digital library of historical Christian literature, theological works, and patristic writings.
-
-### [Early Christian Writings](https://www.earlychristianwritings.com/)
-
-A historical collection of early Christian texts and scholarly resources. Particularly useful for examining the historical context of early Christianity.
-
-This resource includes texts and scholarly perspectives that do not necessarily represent Catholic teaching.
-
-### [Tertullian Project](https://www.tertullian.org/)
-
-A collection of early Christian literature, historical texts, and patristic translations.
-
 ---
 
 ## St. Thomas Aquinas and Scholastic Theology
@@ -87,17 +75,9 @@ A collection of early Christian literature, historical texts, and patristic tran
 
 The principal theological work of St. Thomas Aquinas, addressing the nature of God, creation, human nature, morality, grace, virtue, Christ, and the sacraments.
 
-### [Corpus Thomisticum](https://www.corpusthomisticum.org/)
-
-A comprehensive scholarly collection of the Latin works of St. Thomas Aquinas, including theological and philosophical writings.
-
 ### [Aquinas Institute](https://aquinas.cc/)
 
 A digital resource providing access to the writings of St. Thomas Aquinas, including Latin texts and English translations.
-
-### [Thomistic Institute](https://thomisticinstitute.org/)
-
-Lectures, courses, podcasts, and educational resources exploring Catholic theology and philosophy within the Thomistic intellectual tradition.
 
 ### [Aquinas 101](https://aquinas101.thomisticinstitute.org/)
 
@@ -143,15 +123,11 @@ Catholic educational and evangelization resources addressing theology, philosoph
 
 Resources dedicated to biblical theology and the study of Sacred Scripture within the Catholic tradition. Some materials may require payment.
 
-### [Institute of Catholic Culture](https://instituteofcatholicculture.org/)
-
-Educational lectures and courses covering Catholic theology, Scripture, philosophy, history, and culture.
-
 ---
 
 ## Spiritual Classics and Recommended Reading
 
-The following works provide a valuable foundation for deeper study of the Christian faith.
+The following works provide a valuable foundation for deeper study of the Christian faith, encompassing theology, philosophy, spirituality, apologetics, history, and literature.
 
 ### Patristic Theology
 
@@ -189,6 +165,17 @@ The following works provide a valuable foundation for deeper study of the Christ
 - *The Everlasting Man* — G. K. Chesterton
 - *The Spirit of Catholicism* — Karl Adam
 - *The Faith of Our Fathers* — James Cardinal Gibbons
+
+### Christian Literature and Fiction
+
+The Christian intellectual tradition extends beyond formal works of theology and philosophy. Literature can illuminate profound truths concerning human nature, suffering, virtue, temptation, sacrifice, redemption, and the relationship between humanity and God.
+
+- *The Brothers Karamazov* — Fyodor Dostoevsky
+- *The Lord of the Rings* — J. R. R. Tolkien
+- *The Chronicles of Narnia* — C. S. Lewis
+- *The Screwtape Letters* — C. S. Lewis
+
+These works are recommended for their literary, philosophical, moral, and spiritual insights. Although their authors come from different Christian traditions, their writings offer valuable reflections on the Christian understanding of the human condition. They should not be understood as authoritative expressions of Catholic doctrine.
 
 ---
 
