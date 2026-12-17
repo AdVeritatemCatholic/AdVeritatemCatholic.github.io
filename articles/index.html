@@ -1,5 +1,88 @@
 ---
 layout: default
-title: Articles
+title: Article Library
+description: Explore Catholic theology, Sacred Scripture, philosophy, Church history, and apologetics through the Ad Veritatem article library.
 ---
-<div class="page"><h1>Article library</h1><form class="search" id="filters"><input name="q" id="query" type="search" aria-label="Search articles" placeholder="Search articles"><button>Search</button></form><p><label for="category">Topic: </label><select id="category"><option value="">All topics</option>{% for topic in site.data.topics %}<option>{{ topic.name | escape }}</option>{% endfor %}</select> <button class="reset" id="reset" type="button">Clear filters</button></p><p id="count" aria-live="polite"></p>{% for article in site.articles %}<article class="article" data-category="{{ article.category | escape }}" data-search="{{ article.content | strip_html | escape }}"><small>{{ article.category | escape }}</small><h3><a href="{{ article.url | relative_url }}">{{ article.title | escape }}</a></h3><p>{{ article.description | escape }}</p></article>{% endfor %}<noscript>Search requires JavaScript. All published articles are listed above.</noscript></div><script src="{{ '/assets/search.js' | relative_url }}" defer></script>
+
+<div class="page">
+
+    <h1>Article Library</h1>
+
+    <p>Explore the Catholic faith through theological articles, biblical studies, historical analysis, and philosophical inquiry.</p>
+
+    <form class="search" id="filters" role="search">
+
+        <input name="q"
+               id="query"
+               type="search"
+               aria-label="Search articles"
+               placeholder="Search articles, questions, or theological subjects…">
+
+        <button>Search</button>
+
+    </form>
+
+    <p>
+        <label for="category">Topic: </label>
+
+        <select id="category">
+
+            <option value="">All topics</option>
+
+            {% for topic in site.data.topics %}
+
+            <option value="{{ topic.name | escape }}">
+                {{ topic.name | escape }}
+            </option>
+
+            {% endfor %}
+
+        </select>
+
+        <button class="reset" id="reset" type="button">
+            Clear filters
+        </button>
+    </p>
+
+    <p id="count" aria-live="polite"></p>
+
+    {% assign sorted_articles = site.articles | sort: "date" | reverse %}
+
+    {% for article in sorted_articles %}
+
+    <article class="article"
+             data-category="{{ article.category | escape }}"
+             data-search="{{ article.content | strip_html | escape }}"
+             data-tags="{{ article.tags | join: ' ' | escape }}">
+
+        <small>{{ article.category | escape }}</small>
+
+        <h3>
+            <a href="{{ article.url | relative_url }}">
+                {{ article.title | escape }}
+            </a>
+        </h3>
+
+        <p>{{ article.description | escape }}</p>
+
+        {% if article.date %}
+
+        <p style="font-size: 13px; color: var(--muted);">
+            {{ article.author | default: "Max Goodman" | escape }}
+            ·
+            {{ article.date | date: "%B %-d, %Y" }}
+        </p>
+
+        {% endif %}
+
+    </article>
+
+    {% endfor %}
+
+    <noscript>
+        Search requires JavaScript. All published articles are listed above.
+    </noscript>
+
+</div>
+
+<script src="{{ '/assets/search.js' | relative_url }}" defer></script>
