@@ -9,7 +9,7 @@ title: Contact & Questions
 
 Do you have a question about the Catholic faith? Are you struggling to understand a particular doctrine, interpret a passage of Scripture, or respond to an objection raised against the teachings of the Catholic Church?
 
-Fides Quaerens welcomes sincere questions from Catholics, Protestants, and anyone seeking a deeper understanding of Christianity.
+Ad Veritatem welcomes sincere questions from Catholics, Protestants, and anyone seeking a deeper understanding of Christianity.
 
 Your submissions may help guide the development of future articles and theological resources.
 
@@ -30,7 +30,7 @@ You are welcome to submit:
     width="100%"
     height="1400"
     style="border: 0; border-radius: 8px;"
-    title="Fides Quaerens Questions and Inquiries"
+    title="Ad Veritatem Questions and Inquiries"
     loading="lazy">
     Loading…
   </iframe>
@@ -51,4 +51,4 @@ Please avoid submitting sensitive personal or confidential information.
 The purpose of this resource is to encourage thoughtful dialogue, deepen understanding, and pursue truth with intellectual honesty and Christian charity.
 
 — Max Goodman  
-Founder, Fides Quaerens
+Founder, Ad Veritatem
