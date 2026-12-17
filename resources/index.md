@@ -7,7 +7,7 @@ title: Theological Resources
 
 The following resources are provided to encourage deeper study of Sacred Scripture, Catholic doctrine, Church history, theology, and philosophy.
 
-Fides Quaerens encourages readers to consult primary sources, examine theological arguments in their proper context, and continually deepen their understanding of the faith.
+Ad Veritatem encourages readers to consult primary sources, examine theological arguments in their proper context, and continually deepen their understanding of the faith.
 
 ## Sacred Scripture
 
@@ -206,8 +206,8 @@ The inclusion of an external resource does not imply endorsement of every positi
 
 ## Continuing the Pursuit of Truth
 
-The resources listed here are intended to provide a foundation for continued theological study. This library will expand as Fides Quaerens develops.
+The resources listed here are intended to provide a foundation for continued theological study. This library will expand as Ad Veritatem develops.
 
 Faith seeking understanding is not a pursuit that ends with a single answer, book, or theological argument. It is an ongoing desire to know more deeply the God whom we love.
 
-*Fides Quaerens Intellectum.*
+*Ad Veritatem — Seeking Truth Through Faith and Reason.*
