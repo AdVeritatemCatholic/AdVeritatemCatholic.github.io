@@ -3,3 +3,395 @@
 .brand{display:inline-block}.page{padding:45px 0;max-width:850px;margin:auto}.page h1{font-size:clamp(32px,5vw,48px)}.category{text-decoration:none;text-align:center;display:block}.theme-toggle{background:transparent;color:inherit;border:1px solid currentColor;padding:7px 12px;border-radius:4px}.skip{position:absolute;left:-9999px}.skip:focus{left:10px;top:10px;background:white;color:black;padding:10px;z-index:10}.prose{max-width:760px}.prose img{max-width:100%}.prose blockquote{border-left:3px solid #a68a52;margin-left:0;padding-left:20px}.empty{padding:25px;border:1px solid var(--line);border-radius:5px}.category:focus-visible{outline:3px solid #a77c32}.dark{--cream:#19222d;--ink:#eee6d6;--muted:#c9c0af;--line:#485363}.dark .category,.dark .article{background:#243044;color:var(--ink)}.dark .eyebrow,.dark .article small,.dark .resources a{color:#d5b77e}.dark .category:hover{background:#344256}.dark .search{background:#fff}.dark .category span{color:#d5b77e}
 
 .brand{display:inline-flex;align-items:center;justify-content:center;gap:12px}.brand-mark{width:48px;height:48px;object-fit:contain;border-radius:3px}.hero-emblem{display:block;width:min(100%,420px);height:auto;margin:0 auto 32px;border-radius:4px}.about-emblem{display:block;width:min(100%,280px);height:auto;margin:0 auto 30px;border-radius:4px}@media(max-width:420px){.brand{font-size:28px}.brand-mark{width:38px;height:38px}}
+
+/* ========================================
+   AD VERITATEM — THEOLOGICAL ARTICLE DESIGN
+   ======================================== */
+
+.theological-article {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 48px 0 60px;
+}
+
+.article-back {
+    display: inline-block;
+    margin-bottom: 25px;
+    font: 13px Arial, sans-serif;
+    color: var(--muted);
+    text-decoration: none;
+}
+
+.article-back:hover {
+    text-decoration: underline;
+}
+
+.article-heading .eyebrow {
+    margin: 0 0 12px;
+}
+
+.article-heading h1 {
+    font-size: clamp(34px, 5vw, 52px);
+    line-height: 1.15;
+    letter-spacing: -0.5px;
+    margin: 12px 0 18px;
+    font-weight: normal;
+}
+
+.article-description {
+    font-size: 21px;
+    line-height: 1.6;
+    color: var(--muted);
+    font-style: italic;
+    margin: 0 0 22px;
+}
+
+.article-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    font: 13px/1.6 Arial, sans-serif;
+    color: var(--muted);
+    margin: 20px 0 12px;
+}
+
+.article-meta a {
+    text-decoration: none;
+    border-bottom: 1px solid var(--line);
+}
+
+.article-meta a:hover {
+    border-color: currentColor;
+}
+
+.meta-divider {
+    opacity: 0.65;
+}
+
+.article-updated {
+    font: 12px/1.6 Arial, sans-serif;
+    color: var(--muted);
+    margin: 8px 0;
+}
+
+.article-divider {
+    border: 0;
+    border-top: 1px solid var(--line);
+    margin: 30px 0;
+}
+
+/* Article body and typography */
+
+.article-body {
+    font-size: 19px;
+    line-height: 1.85;
+    overflow-wrap: break-word;
+}
+
+.article-body p {
+    margin: 0 0 24px;
+}
+
+.article-body h2 {
+    font-size: 30px;
+    line-height: 1.3;
+    margin: 42px 0 18px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--line);
+    scroll-margin-top: 25px;
+}
+
+.article-body h3 {
+    font-size: 24px;
+    line-height: 1.4;
+    margin: 32px 0 14px;
+    scroll-margin-top: 25px;
+}
+
+.article-body h4 {
+    font-size: 20px;
+    line-height: 1.4;
+    margin: 26px 0 12px;
+}
+
+.article-body strong {
+    font-weight: bold;
+}
+
+.article-body a {
+    color: #755625;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+
+.article-body a:hover {
+    text-decoration-thickness: 2px;
+}
+
+/* Scripture and theological quotations */
+
+.article-body blockquote {
+    border-left: 3px solid #a68a52;
+    background: rgba(166, 138, 82, 0.07);
+    margin: 28px 0;
+    padding: 18px 24px;
+    font-size: 18px;
+    line-height: 1.8;
+    color: var(--ink);
+}
+
+.article-body blockquote p:last-child {
+    margin-bottom: 0;
+}
+
+/* Lists and tables */
+
+.article-body ul,
+.article-body ol {
+    padding-left: 28px;
+    margin: 18px 0 26px;
+}
+
+.article-body li {
+    margin-bottom: 8px;
+}
+
+.article-body table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    border-collapse: collapse;
+    margin: 28px 0;
+    font-size: 16px;
+}
+
+.article-body th,
+.article-body td {
+    border: 1px solid var(--line);
+    padding: 12px 15px;
+    text-align: left;
+    vertical-align: top;
+}
+
+.article-body th {
+    background: rgba(166, 138, 82, 0.12);
+}
+
+/* Automatic table of contents */
+
+.article-toc {
+    display: block;
+    margin: 28px 0 36px;
+    padding: 20px 24px;
+    background: rgba(166, 138, 82, 0.07);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    color: var(--ink);
+    font-family: Georgia, serif;
+}
+
+.article-toc summary {
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--ink);
+    cursor: pointer;
+}
+
+.article-toc ul {
+    list-style: none;
+    margin: 16px 0 0;
+    padding: 0;
+}
+
+.article-toc li {
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 9px 0;
+}
+
+.article-toc a {
+    text-decoration: none;
+    color: var(--ink);
+}
+
+.article-toc a:hover {
+    text-decoration: underline;
+}
+
+.article-toc .toc-subheading {
+    padding-left: 20px;
+    font-size: 14px;
+}
+
+/* Footnotes and references */
+
+.article-body .footnotes {
+    border-top: 1px solid var(--line);
+    margin-top: 45px;
+    padding-top: 20px;
+    font-size: 15px;
+    line-height: 1.7;
+    color: var(--muted);
+}
+
+.article-body .footnotes p {
+    margin-bottom: 10px;
+}
+
+.article-body sup {
+    font-size: 0.72em;
+    line-height: 0;
+}
+
+.article-body a.footnote {
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.article-body a.reversefootnote {
+    text-decoration: none;
+    margin-left: 5px;
+}
+
+/* Article ending and related articles */
+
+.article-end {
+    text-align: center;
+    font-size: 14px;
+    color: var(--muted);
+    margin: 30px 0 45px;
+}
+
+.article-end a {
+    text-decoration: none;
+}
+
+.article-end a:hover {
+    text-decoration: underline;
+}
+
+.related-articles {
+    padding-top: 30px;
+}
+
+.related-articles h2 {
+    font-size: 26px;
+}
+
+.related-articles .article h3 {
+    font-size: 20px;
+}
+
+/* Dark mode */
+
+.dark .article-body a {
+    color: var(--gold);
+}
+
+.dark .article-body blockquote,
+.dark .article-toc {
+    background: rgba(213, 183, 126, 0.06);
+}
+
+.dark .article-body th {
+    background: rgba(213, 183, 126, 0.1);
+}
+
+/* Mobile article formatting */
+
+@media (max-width: 600px) {
+    .theological-article {
+        padding: 30px 0 40px;
+    }
+
+    .article-heading h1 {
+        font-size: 34px;
+    }
+
+    .article-description {
+        font-size: 18px;
+    }
+
+    .article-body {
+        font-size: 17px;
+        line-height: 1.8;
+    }
+
+    .article-body h2 {
+        font-size: 26px;
+    }
+
+    .article-body h3 {
+        font-size: 21px;
+    }
+
+    .article-body blockquote {
+        padding: 14px 18px;
+        font-size: 17px;
+    }
+
+    .article-toc {
+        padding: 16px 18px;
+    }
+}
+
+/* Print-friendly theological articles */
+
+@media print {
+    body,
+    body.dark {
+        background: white !important;
+        color: black !important;
+        --ink: #000;
+        --muted: #444;
+        --line: #ccc;
+    }
+
+    body > header,
+    body > footer,
+    .skip,
+    .article-back,
+    .article-toc,
+    .article-end,
+    .related-articles,
+    .theme-toggle {
+        display: none !important;
+    }
+
+    main,
+    .theological-article {
+        max-width: none;
+        width: 100%;
+        padding: 0;
+        margin: 0;
+    }
+
+    .article-body {
+        font-size: 11pt;
+        line-height: 1.6;
+    }
+
+    .article-heading h1 {
+        font-size: 24pt;
+    }
+
+    .article-description {
+        font-size: 13pt;
+    }
+
+    .article-body h2,
+    .article-body h3,
+    .article-body h4 {
+        break-after: avoid;
+    }
+
+    .article-body blockquote {
+        background: transparent;
+        break-inside: avoid;
+    }
+
+    .article-body a {
+        color: black;
+    }
+}
