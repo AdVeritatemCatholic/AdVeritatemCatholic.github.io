@@ -1,6 +1,6 @@
-title: Fides Quaerens
-description: A free Catholic resource exploring faith through Scripture, Tradition, history, and reason.
-url: https://fidesquaerens.github.io
+title: Ad Veritatem
+description: A free Catholic resource seeking truth through Sacred Scripture, Sacred Tradition, theology, philosophy, and reason.
+url: https://adveritatemcatholic.github.io
 baseurl: ""
 markdown: kramdown
 collections:
