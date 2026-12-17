@@ -395,3 +395,95 @@
         color: black;
     }
 }
+
+/* AD VERITATEM — ILLUSTRATED THEOLOGICAL CATEGORIES */
+
+.illustrated-categories {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.illustrated-category {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 0 22px;
+    overflow: hidden;
+    border: 1px solid #bba16d;
+    border-radius: 5px;
+    background: #fdfaf4;
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.illustrated-category:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(32, 43, 58, 0.14);
+}
+
+.category-emblem {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    background: var(--navy);
+    border-bottom: 2px solid #bba16d;
+}
+
+.category-title {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    line-height: 1.35;
+    color: var(--ink);
+    padding: 18px 14px 10px;
+}
+
+.category-description {
+    font-family: Georgia, serif;
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--muted);
+    padding: 0 16px;
+}
+
+.dark .illustrated-category {
+    background: #243044;
+    border-color: #8e7852;
+}
+
+.dark .illustrated-category:hover {
+    background: #2e3c50;
+}
+
+@media (max-width: 1000px) {
+    .illustrated-categories {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 700px) {
+    .illustrated-categories {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .category-title {
+        font-size: 17px;
+        padding: 14px 10px 8px;
+    }
+
+    .category-description {
+        font-size: 13px;
+        padding: 0 10px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .illustrated-category {
+        transition: none;
+    }
+
+    .illustrated-category:hover {
+        transform: none;
+    }
+}
