@@ -1,1 +1,23 @@
-<div class="categories">{% for topic in site.data.topics %}<a class="category" href="{{ '/articles/' | relative_url }}?category={{ topic.name | url_encode }}"><span aria-hidden="true">{{ topic.icon }}</span>{{ topic.name | escape }}</a>{% endfor %}</div>
+<div class="categories illustrated-categories">
+    {% for topic in site.data.topics %}
+
+    <a class="category illustrated-category"
+       href="{{ '/articles/' | relative_url }}?category={{ topic.name | url_encode }}">
+
+        <img class="category-emblem"
+             src="{{ topic.image | relative_url }}"
+             alt=""
+             loading="lazy">
+
+        <div class="category-title">
+            {{ topic.name | escape }}
+        </div>
+
+        <div class="category-description">
+            {{ topic.description | escape }}
+        </div>
+
+    </a>
+
+    {% endfor %}
+</div>
