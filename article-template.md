@@ -5,6 +5,10 @@ author: "Max Goodman"
 date: YYYY-MM-DD
 last_modified_at:
 category: "Category Name"
+tags:
+  - Topic One
+  - Topic Two
+  - Topic Three
 ---
 
 Begin writing your article here.
