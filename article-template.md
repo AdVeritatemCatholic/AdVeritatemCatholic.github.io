@@ -1,20 +1,28 @@
 ---
-title: "Your question here"
-description: "A short summary."
-category: "Salvation & Justification"
+title: "Article Title"
+description: "A brief description of the article."
 author: "Max Goodman"
-date: 2026-12-16
+date: YYYY-MM-DD
+last_modified_at:
+category: "Category Name"
 ---
-## Short answer
 
-## Biblical evidence
+Begin writing your article here.
 
-## Historical Christian teaching
+## Optional Section Heading
 
-## Theological explanation
+Continue your article here.
 
-## Objections and responses
+### Optional Subheading
 
-## Conclusion
+Continue your discussion here.
 
-## Sources and further reading
+> Insert a quotation from Scripture, a Church Father, a saint, or a theological source.
+>
+> — Source
+
+Continue your article here.
+
+Example of a citation using a footnote.[^1]
+
+[^1]: Author, *Title of Work*, relevant chapter, section, or page number.
