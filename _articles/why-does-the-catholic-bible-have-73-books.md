@@ -2,7 +2,7 @@
 title: "Why Does the Catholic Bible Have 73 Books?"
 description: "An examination of the biblical, Jewish, and early Christian evidence for the Deuterocanonical books, the historical foundations of the Protestant Old Testament canon, and the Catholic Church's authoritative recognition of Sacred Scripture."
 author: "Max Goodman"
-date: 2026-12-17
+date: 2026-12-19
 category: "Divine Revelation, Scripture & Tradition"
 tags:
   - Biblical Canon
