@@ -2,7 +2,7 @@
 title: "Did Christ Establish a Visible and Authoritative Church?"
 description: "A biblical and historical examination of the visible, spiritual, and authoritative nature of the Church Christ established, engaging Catholic, Reformed, and Lutheran understandings of ecclesial unity."
 author: "Max Goodman"
-date: 2026-12-18
+date: 2026-12-22
 category: "The Church, Papacy & Ecumenism"
 tags:
   - Ecclesiology
