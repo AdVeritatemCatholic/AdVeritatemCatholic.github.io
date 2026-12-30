@@ -2,7 +2,7 @@
 title: "The Biblical Canon: How Do We Know What Is Scripture?"
 description: "A biblical, historical, and theological examination of the formation of the biblical canon, how Christians recognize divinely inspired Scripture, and the implications for ecclesial authority."
 author: "Max Goodman"
-date: 2026-12-17
+date: 2026-12-18
 category: "Divine Revelation, Scripture & Tradition"
 tags:
   - Biblical Canon
