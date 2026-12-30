@@ -2,7 +2,7 @@
 title: "Does Scripture Teach Sola Scriptura?"
 description: "A biblical, historical, and philosophical examination of sola scriptura, engaging classical and contemporary Protestant defenses while establishing the Catholic understanding of Sacred Scripture, apostolic Tradition, and ecclesiastical authority."
 author: "Max Goodman"
-date: 2026-12-18
+date: 2026-12-21
 category: "Divine Revelation, Scripture & Tradition"
 tags:
   - Sola Scriptura
